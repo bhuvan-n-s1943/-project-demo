@@ -1,2 +1,2 @@
 # -project-demo
-This is my Git Reposritory
+This is my Git Repository
